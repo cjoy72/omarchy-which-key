@@ -1,0 +1,122 @@
+{
+  "WhichKeyModel.js": {
+    "mtime": 1797688408.7731752,
+    "seen": 1797690172.650405,
+    "ast_hash": "f8afaa227c9f9896a91393634cad17fa",
+    "semantic_hash": "f8afaa227c9f9896a91393634cad17fa"
+  },
+  "WhichKeySettings.js": {
+    "mtime": 1797688408.7731752,
+    "seen": 1797690172.65041,
+    "ast_hash": "c9f2f2d0f2f0c289392061382beaae42",
+    "semantic_hash": "c9f2f2d0f2f0c289392061382beaae42"
+  },
+  "manifest.json": {
+    "mtime": 1797688408.7746277,
+    "seen": 1797690172.6504128,
+    "ast_hash": "7ff52bc984d9444f7fa0ded275d47734",
+    "semantic_hash": "7ff52bc984d9444f7fa0ded275d47734"
+  },
+  "scripts/disable-integration": {
+    "mtime": 1797688408.775175,
+    "seen": 1797690172.650414,
+    "ast_hash": "c562d83dbcd8072294efd036c311d166",
+    "semantic_hash": "c562d83dbcd8072294efd036c311d166"
+  },
+  "scripts/enable-integration": {
+    "mtime": 1797688408.7756524,
+    "seen": 1797690172.6504157,
+    "ast_hash": "b1c394da47b848f19f5c52fa77a8da4f",
+    "semantic_hash": "b1c394da47b848f19f5c52fa77a8da4f"
+  },
+  "scripts/install-bindings": {
+    "mtime": 1797688408.7756524,
+    "seen": 1797690172.650417,
+    "ast_hash": "2a2dc5a6be2a4d19ecce902d4a24825f",
+    "semantic_hash": "2a2dc5a6be2a4d19ecce902d4a24825f"
+  },
+  "scripts/integration-status": {
+    "mtime": 1797688408.7756524,
+    "seen": 1797690172.6504185,
+    "ast_hash": "725b2ab4d16f3b553f1ea8560df50351",
+    "semantic_hash": "725b2ab4d16f3b553f1ea8560df50351"
+  },
+  "scripts/uninstall-bindings": {
+    "mtime": 1797688408.7756524,
+    "seen": 1797690172.6504197,
+    "ast_hash": "ea32762419a603e2a9cfeca38e858328",
+    "semantic_hash": "ea32762419a603e2a9cfeca38e858328"
+  },
+  "scripts/which-key-bindings": {
+    "mtime": 1797688408.7756524,
+    "seen": 1797690172.650421,
+    "ast_hash": "f71cb102c84f29fdffd166b7b30ab8b8",
+    "semantic_hash": "f71cb102c84f29fdffd166b7b30ab8b8"
+  },
+  "scripts/which-key-settings": {
+    "mtime": 1797688408.7756524,
+    "seen": 1797690172.650422,
+    "ast_hash": "ca6d60d753b6afe8a2343c57a1c07ff3",
+    "semantic_hash": "ca6d60d753b6afe8a2343c57a1c07ff3"
+  },
+  "scripts/which-key-trigger": {
+    "mtime": 1797688408.7756524,
+    "seen": 1797690172.6504233,
+    "ast_hash": "6395a2c0025766d0861a6953e467523a",
+    "semantic_hash": "6395a2c0025766d0861a6953e467523a"
+  },
+  "tests/load.js": {
+    "mtime": 1797688408.776065,
+    "seen": 1797690172.6504247,
+    "ast_hash": "a6a304c1e502ec176bc399469145f9f1",
+    "semantic_hash": "a6a304c1e502ec176bc399469145f9f1"
+  },
+  "tests/test_bindings.sh": {
+    "mtime": 1797688408.776065,
+    "seen": 1797690172.6504261,
+    "ast_hash": "1c1bcc50f888f6165e28663c32303201",
+    "semantic_hash": "1c1bcc50f888f6165e28663c32303201"
+  },
+  "tests/test_install.sh": {
+    "mtime": 1797688408.776065,
+    "seen": 1797690172.650427,
+    "ast_hash": "cedc25ce9969c8dafe4f89834f9258cd",
+    "semantic_hash": "cedc25ce9969c8dafe4f89834f9258cd"
+  },
+  "tests/test_install_compound_modmap.sh": {
+    "mtime": 1797688408.7761753,
+    "seen": 1797690172.6504285,
+    "ast_hash": "bc25a7a0335b22adfa5204cf67b92a7c",
+    "semantic_hash": "bc25a7a0335b22adfa5204cf67b92a7c"
+  },
+  "tests/test_lifecycle.sh": {
+    "mtime": 1797688408.7761753,
+    "seen": 1797690172.6504297,
+    "ast_hash": "f1ae5407c98c38401ac3bf84b3f5c8bc",
+    "semantic_hash": "f1ae5407c98c38401ac3bf84b3f5c8bc"
+  },
+  "tests/test_model.js": {
+    "mtime": 1797688408.7761753,
+    "seen": 1797690172.6504307,
+    "ast_hash": "1cf882e7eaba735fde0c56f6629d650a",
+    "semantic_hash": "1cf882e7eaba735fde0c56f6629d650a"
+  },
+  "tests/test_settings.js": {
+    "mtime": 1797688408.7761753,
+    "seen": 1797690172.650432,
+    "ast_hash": "ee3e547ccbae05bd277fcaf66340a7bd",
+    "semantic_hash": "ee3e547ccbae05bd277fcaf66340a7bd"
+  },
+  "tests/test_settings_script.sh": {
+    "mtime": 1797688408.7761753,
+    "seen": 1797690172.6504333,
+    "ast_hash": "9130a54d81c4e2e08568d741f226f392",
+    "semantic_hash": "9130a54d81c4e2e08568d741f226f392"
+  },
+  "tests/test_source.sh": {
+    "mtime": 1797688408.7761753,
+    "seen": 1797690172.6504343,
+    "ast_hash": "9e62b6a2f3a7f0d92d9def5dc9ade9a0",
+    "semantic_hash": "9e62b6a2f3a7f0d92d9def5dc9ade9a0"
+  }
+}
